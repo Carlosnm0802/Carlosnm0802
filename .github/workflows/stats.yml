@@ -18,7 +18,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=2C99B8&icon_color=2C99B8&text_color=8b949e
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&count_private=true&hide=stars,issues,contribs&hide_rank=true&bg_color=00000000&title_color=2C99B8&icon_color=2C99B8&text_color=8b949e
           path: profile/stats.svg
           # Uses your PAT if you add the STATS_PAT secret (counts private repos); otherwise the default token
           token: ${{ secrets.STATS_PAT || secrets.GITHUB_TOKEN }}
