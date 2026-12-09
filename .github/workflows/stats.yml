@@ -1,0 +1,32 @@
+name: Update GitHub stats card
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # every day, 00:00 Mexico City
+  workflow_dispatch:       # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=2C99B8&icon_color=2C99B8&text_color=8b949e
+          path: profile/stats.svg
+          # Uses your PAT if you add the STATS_PAT secret (counts private repos); otherwise the default token
+          token: ${{ secrets.STATS_PAT || secrets.GITHUB_TOKEN }}
+
+      - name: Commit card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "Update stats card" || exit 0
+          git push
