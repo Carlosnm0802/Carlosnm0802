@@ -85,9 +85,8 @@ Next step: an ETL into PostgreSQL (Docker) with a Pareto / first-pass-yield dash
 
 ## 📈 GitHub stats
 
-<!-- Swap github-readme-stats.vercel.app for YOUR self-hosted Vercel instance; count_private only works there -->
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Carlosnm0802&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="profile/stats.svg" alt="GitHub stats" />
 </p>
 
 ---
