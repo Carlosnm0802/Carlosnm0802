@@ -1,11 +1,11 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Carlos%20Nares&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20Software%20Engineer%20%7C%20AI&descAlignY=58&descSize=18" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Carlos%20Nares&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Data%20%26%20BI&descAlignY=58&descSize=18" alt="Header" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Carlosnm0802">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2C99B8&center=true&vCenter=true&width=600&lines=Turning+data+into+decisions+%F0%9F%93%8A;Building+APIs+and+full+stack+apps+%E2%9A%99%EF%B8%8F;Python+%E2%80%A2+SQL+%E2%80%A2+FastAPI+%E2%80%A2+PostgreSQL;Exploring+Generative+AI+%F0%9F%A4%96" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2C99B8&center=true&vCenter=true&width=600&lines=Turning+data+into+decisions+%F0%9F%93%8A;From+ETL+to+API+to+dashboard+%E2%9A%99%EF%B8%8F;Python+%E2%80%A2+SQL+%E2%80%A2+FastAPI+%E2%80%A2+PostgreSQL;Exploring+Generative+AI+%F0%9F%A4%96" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,12 +20,21 @@
 
 ## 👋 About me
 
-I'm a **Computer Systems Engineering** student at Instituto Tecnológico de Ocotlán (Jalisco, México) who works at the intersection of **data and software**.
+Computer Systems Engineer (Instituto Tecnológico de Ocotlán, Jalisco, MX) who builds **data-driven web apps**: from the ETL and the database to the API and the dashboard people actually use.
 
-- 📊 **HR Analyst Intern @ Nestlé** — building ETL pipelines, KPI reports and BI dashboards for Human Resources
-- 💻 **Full Stack Developer** — shipped production platforms for real clients (gym management, e-commerce, factory inventory)
-- 🔭 Currently learning: **Data Engineering** (dbt, orchestration, Docker) and **Generative AI** applications
-- 🌎 Spanish (native) · English (professional working proficiency)
+- 🏭 **Nestlé (HR, 2026):** built *InsightRH*, an ETL pipeline from SAP exports → PostgreSQL → BI dashboard with AI-generated executive summaries.
+- 💼 **Freelance full-stack developer** for real clients (e-commerce, schools, gyms).
+- 🎯 **Looking for:** data-oriented backend, data engineering or BI roles.
+- 🌎 Spanish (native) · English (professional)
+
+---
+
+## 🔨 Currently building
+
+**`test-log-toolkit`**: a Python CLI that parses synthetic test-station logs on Linux and reports failure rates by station, with pytest + GitHub Actions.
+Next step: an ETL into PostgreSQL (Docker) with a Pareto / first-pass-yield dashboard.
+
+<!-- Update this section every time you close a roadmap level -->
 
 ---
 
@@ -34,7 +43,7 @@ I'm a **Computer Systems Engineering** student at Instituto Tecnológico de Ocot
 **Data & Analytics**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,supabase&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,postgres,supabase&theme=dark" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="48" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" height="48" />
 </p>
@@ -42,41 +51,43 @@ I'm a **Computer Systems Engineering** student at Instituto Tecnológico de Ocot
 **Backend & Web**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,js,react,nextjs,php,html,css&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=fastapi,js,react,nextjs,html,css&theme=dark" />
 </p>
 
-**Cloud & Tools**
+**Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,vercel,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&theme=dark" />
+</p>
+
+**Learning now**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,docker&theme=dark" />
 </p>
 
 ---
 
 ## 🚀 Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🏫 **SII – Instituto Tecnológico de Ocotlán** | Institution-wide academic system: PostgreSQL architecture aligned with a legacy system + async REST APIs | `Python` `PostgreSQL` `React` `Next.js` |
-| 🛒 [**Aegon Perfumes**](https://github.com/Carlosnm0802/aegon-perfumes) | Complete e-commerce platform for a real client, delivered across 7 phases from requirements to deployment | `JavaScript` `Supabase` |
-| 🏭 [**Uniformes FOJ**](https://github.com/Carlosnm0802/Uniformes_FOJ) | Uniform delivery and inventory tracking for a factory in Ocotlán | `JavaScript` |
-| ♻️ **GreenSnap** | Recycling platform with waste classification and location-based recycling-center recommendations | `Python` `FastAPI` `SQL` |
-| 🤖 [**ICIA**](https://github.com/Carlosnm0802/ICIA) | Student and payments management system for a robotics & English school | `Python` |
-| ✅ [**Pulso**](https://github.com/Carlosnm0802/pulso) | PWA for personal tasks and habit tracking | `JavaScript` `PWA` |
+| Project | What it does | Stack | Highlights |
+|---|---|---|---|
+| 🛒 [**Aegon Perfumes**](https://github.com/Carlosnm0802/aegon-perfumes) | Complete e-commerce platform for a real client, delivered across 7 phases from requirements to deployment | `JavaScript` `Supabase` | In production · card and OXXO payments |
+| 🤖 [**ICIA**](https://github.com/Carlosnm0802/ICIA) | Students, attendance and payments for a robotics & English school with 4 branches | `Python` `SQLAlchemy` `Alembic` `pytest` | PRD + architecture docs · DB migrations · tests |
+| 🏭 [**Uniformes FOJ**](https://github.com/Carlosnm0802/Uniformes_FOJ) | Replaces a paper log for uniform requests and inventory at a factory in Ocotlán | `JavaScript` `Supabase` `PWA` | ~300 users · request state machine · roles + audit log · Excel import · tests |
+| 💰 [**Balance**](https://github.com/Carlosnm0802/Balance) | Multi-user personal expense tracker | `FastAPI` `PostgreSQL` `React` | Auth built from scratch · unit + integration tests · deployed |
+| ✅ [**Pulso**](https://github.com/Carlosnm0802/pulso) | PWA for personal tasks and habit tracking | `JavaScript` `Supabase` `Chart.js` | Row Level Security · streaks computed in SQL (RPC) · installable |
+| 🏫 **SII – Instituto Tecnológico de Ocotlán** | Institution-wide academic system: PostgreSQL architecture aligned with a legacy system + async REST APIs | `Python` `PostgreSQL` `React` `Next.js` | In use at the institute |
 
-<!-- Replace the project names without links with their repo URL once they are public -->
+<!-- Replace project names without links with their repo URL once they are public -->
 
 ---
 
 ## 📈 GitHub stats
 
+<!-- Swap github-readme-stats.vercel.app for YOUR self-hosted Vercel instance; count_private only works there -->
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Carlosnm0802&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Carlosnm0802&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Carlosnm0802&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -84,6 +95,12 @@ I'm a **Computer Systems Engineering** student at Instituto Tecnológico de Ocot
 ## 🏅 Certifications
 
 `Google Data Analytics` · `AWS Cloud Practitioner Essentials` · `Python Essentials 1 (Cisco)` · `Scrum Fundamentals` · `AI Fundamentals (IBM)`
+
+---
+
+## 📫 Contact
+
+Open to opportunities in Guadalajara or remote. Reach me on [LinkedIn](https://www.linkedin.com/in/carlos-enrique-nares-montano-58b201298) or by [email](mailto:carlosnaresmon@gmail.com).
 
 <!-- ============ FOOTER ============ -->
 <p align="center">
