@@ -31,8 +31,9 @@ Computer Systems Engineer (Instituto Tecnológico de Ocotlán, Jalisco, MX) who 
 
 ## 🔨 Currently building
 
-**`test-log-toolkit`**: a Python CLI that parses synthetic test-station logs on Linux and reports failure rates by station, with pytest + GitHub Actions.
-Next step: an ETL into PostgreSQL (Docker) with a Pareto / first-pass-yield dashboard.
+**InsightRH-demo**: a public version of my Nestlé HR analytics project built on synthetic data. Python ETL → PostgreSQL → BI dashboard with KPIs for overtime, absenteeism and attendance.
+
+Next up (2027): `test-log-toolkit`, a Python + Linux tool for analyzing test-station logs.
 
 <!-- Update this section every time you close a roadmap level -->
 
